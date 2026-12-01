@@ -1,6 +1,6 @@
 # carbon-shift: ishni toza vaqtga siljitish tajribasi
 
-[English version](README.md)
+[O'zbekcha versiya](README.uz.md)
 
 ## Bu nima?
 
