@@ -10,11 +10,11 @@ tests the second rule: shift what cannot be avoided.
 ## Results (updated automatically)
 
 <!-- STATS:START -->
-Runs: **22** (2026-12-01 to 2026-12-14, UTC). Assumed job: 10 kW for 4 h, postponable by up to 12 h.
+Runs: **23** (2026-12-01 to 2026-12-15, UTC). Assumed job: 10 kW for 4 h, postponable by up to 12 h.
 
-- Average saving per job: **19.3%** (best single run: 51.8%)
-- Average avoided CO2 per job: **1.58 kg**
-- Average delay chosen: 8.0 h
+- Average saving per job: **18.5%** (best single run: 51.8%)
+- Average avoided CO2 per job: **1.51 kg**
+- Average delay chosen: 7.7 h
 
 ![chart](docs/chart.png)
 <!-- STATS:END -->
